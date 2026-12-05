@@ -2,7 +2,7 @@
   "mcpServers": {
     "ctrlpi-remote": {
       "command": "npx",
-      "args": ["-y", "ctrlpi-remote@0.9.52"]
+      "args": ["-y", "ctrlpi-remote@0.9.53"]
     }
   }
 }

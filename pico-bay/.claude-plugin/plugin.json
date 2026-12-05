@@ -1,7 +1,7 @@
 {
   "name": "pico-bay",
   "displayName": "Pico Bay - manage Pico and ESP32 boards over USB",
-  "version": "0.9.52",
+  "version": "0.9.60",
   "description": "Work with Raspberry Pi Pico and ESP32 boards over USB: browse and edit files, run Python, install MicroPython and the ctrlPi API.",
   "author": {
     "name": "ctrlPi",

@@ -55,7 +55,7 @@ Ask Claude to open the pico-bay or pi-bay web interface, and it opens in the bro
 
 ## What it runs, sends and stores
 
-- **Runs:** `npx -y ctrlpi-remote@0.9.52`, which downloads that exact version from the npm registry and starts it over stdio. The package has no dependencies.
+- **Runs:** `npx -y ctrlpi-remote@0.9.53`, which downloads that exact version from the npm registry and starts it over stdio. The package has no dependencies.
 - **Local network:** at the start (and when you ask it to search again) it probes every address of your local /24 subnet on ports 8315, 7426 and 3141 with `GET /hello` to find the servers. Every tool call is an HTTP request to that machine's `/mcp`, with its key.
 - **Key:** the first time, it gives each server a new random key, so only this computer can use it afterwards. The keys never go through your conversation with Claude.
 - **Stored on your computer:** the addresses and keys in `~/.ctrlpi/remote-config.json`, readable by you only.
