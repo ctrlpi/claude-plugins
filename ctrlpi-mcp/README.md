@@ -46,7 +46,7 @@ Then ask, for example: "List my ctrlPi agents" or "Pulse the relay on garage-pi 
 
 ## What it runs, sends and stores
 
-- **Runs:** `npx -y ctrlpi-mcp@0.9.52`, which downloads that exact version from the npm registry and starts it over stdio. The package has no dependencies.
+- **Runs:** `npx -y ctrlpi-mcp@0.9.71`, which downloads that exact version from the npm registry and starts it over stdio. The package has no dependencies.
 - **Local network:** at start and every hour, the server probes every address of your local /24 subnet on port 8314 to find agents. All tool calls are HTTP requests to your agents, with each agent's API key.
 - **On the boards:** tools can switch outputs, change pin and agent settings, write and run scripts, restart or reboot a board, and upgrade an agent. On upgrade, the agent downloads its own new release from GitHub.
 - **Stored on your computer:** the agent list and keys in `~/.ctrlpi/agents-config.json`. The bridge tools write only `~/.ctrlpi/matter-config.json` and the ctrlPi entry of Homebridge's `config.json`, each with a `.bak` copy of the old file.
